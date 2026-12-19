@@ -2,20 +2,25 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+This repository is a personal web development learning project.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+Security updates will be considered for the latest version of the project.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+If you discover a security vulnerability, please report it responsibly.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Please do not publicly disclose sensitive security issues.
+
+You can contact the repository owner through GitHub:
+
+https://github.com/waniyaamir114-sketch
+
+Include the following information:
+
+- A description of the issue.
+- Steps to reproduce the problem.
+- Potential impact.
+- Any suggested solution.
+
+Thank you for helping keep this project safe!
